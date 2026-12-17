@@ -293,7 +293,7 @@
             "authors": [
                 {
                     "name": "WordPress",
-                    "homepage": "https://wordpress.org"
+                    "homepage": "https://wordpress.org/"
                 }
             ],
             "description": "PHP DTOs for the Model Context Protocol (MCP) specification",

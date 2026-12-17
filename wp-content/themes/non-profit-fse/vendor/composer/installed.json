@@ -30,7 +30,7 @@
                 {
                     "name": "ThemeIsle team",
                     "email": "friends@themeisle.com",
-                    "homepage": "https://themeisle.com"
+                    "homepage": "https://themeisle.com/"
                 }
             ],
             "description": "Themeisle SDK library.",
